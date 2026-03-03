@@ -1,0 +1,15 @@
+name = "render-keepalive"
+main = "src/index.js"
+compatibility_date = "2024-03-03"
+
+[triggers]
+# Runs every 10 minutes.
+crons = ["*/12 * * * *"]
+
+[observability]
+[observability.logs]
+enabled = true
+invocation_logs = true
+
+[observability.traces]
+enabled = false

@@ -2,6 +2,10 @@ name = "render-keepalive"
 main = "src/index.js"
 compatibility_date = "2024-03-03"
 
+[vars]
+SERVER_URL = "https://odoo-attendance-telegram-bot.onrender.com/health"
+
+
 [triggers]
 # Runs every 10 minutes.
 crons = ["*/12 * * * *"]

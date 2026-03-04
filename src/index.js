@@ -5,10 +5,11 @@ export default {
     // This adds a bit of randomness so it doesn't hit exactly on the 10th minute every time
     const randomDelayMs = Math.floor(Math.random() * 60000);
     console.log(`Waiting for ${randomDelayMs}ms before making the request...`);
-    const url = process.env.SERVER_URL;
+    const url = env.SERVER_URL;
 
     if (!url) {
-      throw new Error("SERVER_URL is not defined");
+      console.error("SERVER_URL is not defined in the environment (env.SERVER_URL)");
+      return;
     }
     // Sleep for the random delay
     await new Promise((resolve) => setTimeout(resolve, randomDelayMs));
